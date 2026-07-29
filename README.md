@@ -14,9 +14,9 @@ Track and manage your job applications with analytics.
 
 ```bash
 pip install -r requirements.txt
-python app.py
+streamlit run app.py
 ```
 
 ## Tech Stack
 
-- Python, Streamlit, SQLite
+- Python, Streamlit, pandas (CSV storage)
